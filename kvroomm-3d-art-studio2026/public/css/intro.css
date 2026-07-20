@@ -1,0 +1,112 @@
+.intro-body {
+    background: var(--bg-void);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.intro-screen {
+    position: relative;
+    z-index: 1;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-6);
+    padding: var(--space-6);
+    text-align: center;
+}
+
+.intro-logo-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    animation: intro-fade-down 900ms var(--ease-signature) both;
+}
+.intro-eyebrow {
+    font-size: var(--fs-sm);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+.intro-logo {
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    background: var(--gradient-signature);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 30px rgba(91, 140, 255, 0.35));
+}
+.intro-sub {
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    letter-spacing: 0.5em;
+    color: var(--violet-2);
+}
+
+.intro-video-wrap {
+    position: relative;
+    width: min(720px, 88vw);
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-surface);
+    animation: intro-fade-up 900ms 200ms var(--ease-signature) both;
+    box-shadow: var(--shadow-card), var(--shadow-glow-blue);
+}
+.intro-video { width: 100%; height: 100%; object-fit: cover; }
+.intro-video-frame {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-strong);
+    pointer-events: none;
+    box-shadow: inset 0 0 60px rgba(61, 107, 255, 0.15);
+}
+.intro-video-wrap.video-fallback::after {
+    content: 'Video de presentation a venir';
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    background: var(--bg-surface);
+}
+
+.intro-progress-wrap {
+    width: min(320px, 60vw);
+    height: 3px;
+    background: var(--border-subtle);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+.intro-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--gradient-signature);
+    transition: width 60ms linear;
+}
+
+.intro-skip {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+    letter-spacing: 0.05em;
+    transition: color var(--dur-fast);
+}
+.intro-skip:hover { color: var(--electric-blue-2); }
+
+@keyframes intro-fade-down {
+    from { opacity: 0; transform: translateY(-24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes intro-fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

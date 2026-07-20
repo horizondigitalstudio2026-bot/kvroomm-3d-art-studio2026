@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvroomm 3D Art Studio - Accueil</title>
+    <meta name="description" content="Kvroomm 3D Art Studio - La plateforme de reference pour decouvrir, partager et vendre des oeuvres d'art 3D.">
+    <link rel="icon" href="/assets/images/icons/favicon.png">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+        <nav class="nav">
+            <a href="/index.html" class="nav-logo">KVROOMM</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/index.html">Accueil</a></li>
+                <li><a href="/shop.html">Boutique</a></li>
+                <li><a href="/about.html">A propos</a></li>
+                <li class="auth-user"><a href="/chatsam.html">ChatSAM</a></li>
+                <li class="auth-user"><a href="/dashboard.html">Mon profil</a></li>
+                <li class="auth-admin"><a href="/admin.html">Administration</a></li>
+                <li class="auth-user"><a href="/auth/logout.html">Deconnexion</a></li>
+                <li class="auth-guest"><a href="/login.html">Connexion</a></li>
+                <li class="auth-guest"><a href="/register.html" class="btn btn-primary btn-sm">Inscription</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">&#9776;</button>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+        <div class="horizon-grid"><div class="glow-orb"></div></div>
+        <div class="container hero-content">
+            <span class="eyebrow">L'atelier numerique des createurs 3D</span>
+            <h1 class="hero-title">Ou l'imaginaire<br><span class="gradient-text">prend forme en 3D.</span></h1>
+            <p class="hero-slogan">Decouvrez, partagez et vendez des oeuvres 3D d'exception, dans un espace pense pour les createurs les plus ambitieux.</p>
+            <div class="hero-actions">
+                <a href="/shop.html" class="btn btn-primary">Explorer la boutique</a>
+                <a href="#video" class="btn btn-ghost">Voir la presentation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== VIDEO DE PRESENTATION ===================== -->
+    <section class="section" id="video">
+        <div class="container">
+            <div class="video-frame">
+                <video controls poster="/assets/images/icons/intro-poster.jpg" preload="none">
+                    <source src="/assets/intro-video.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== HISTOIRE / MISSION / VISION ===================== -->
+    <section class="section">
+        <div class="container story-grid">
+            <div class="story-card">
+                <span class="story-index">Histoire</span>
+                <p>Kvroomm est ne d'une conviction simple : l'art 3D merite un foyer aussi soigne que les oeuvres qu'il accueille. D'un atelier personnel de creation numerique, la plateforme est devenue un espace ouvert a une communaute mondiale de createurs 3D.</p>
+            </div>
+            <div class="story-card">
+                <span class="story-index">Mission</span>
+                <p>Offrir aux artistes 3D un espace elegant et rapide pour publier leurs creations, se faire decouvrir, et vivre de leur talent grace a un systeme de vente accompagne et securise.</p>
+            </div>
+            <div class="story-card">
+                <span class="story-index">Vision</span>
+                <p>Devenir la reference mondiale de l'art 3D digital, un lieu ou chaque createur, du debutant au studio confirme, trouve son public et ses opportunites.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== STATISTIQUES (rempli par JS) ===================== -->
+    <section class="section stats-section">
+        <div class="container stats-grid" id="statsGrid">
+            <div class="stat-item">
+                <span class="stat-number" data-stat="total_artworks">0+</span>
+                <span class="stat-label">Oeuvres publiees</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-stat="total_artists">0+</span>
+                <span class="stat-label">Createurs actifs</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-stat="total_downloads">0+</span>
+                <span class="stat-label">Telechargements</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-stat="total_sales">0+</span>
+                <span class="stat-label">Ventes realisees</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALERIE POPULAIRE (rempli par JS) ===================== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Galerie populaire</h2>
+                <a href="/shop.html" class="link-more">Voir toute la boutique &rarr;</a>
+            </div>
+            <div class="popular-grid" id="popularGrid">
+                <p class="empty-state">Chargement de la galerie...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORIES (rempli par JS) ===================== -->
+    <section class="section" id="categories">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Categories</h2>
+            </div>
+            <div class="categories-grid" id="categoriesGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="section cta-section">
+        <div class="container cta-inner">
+            <h2>Pret a exposer votre univers 3D ?</h2>
+            <p>Rejoignez une communaute de createurs et donnez vie a vos oeuvres devant un public mondial.</p>
+            <a href="/shop.html" class="btn btn-primary">Explorer la boutique</a>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="nav-logo">KVROOMM</span>
+                    <p>L'atelier numerique ou les createurs 3D exposent, partagent et vendent leurs oeuvres au monde entier.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explorer</h4>
+                    <ul>
+                        <li><a href="/shop.html">Boutique</a></li>
+                        <li><a href="/shop.html?type=free">Oeuvres gratuites</a></li>
+                        <li><a href="/shop.html?type=paid">Oeuvres premium</a></li>
+                        <li><a href="/about.html#categories">Categories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Vendre</h4>
+                    <ul>
+                        <li><a href="/about.html#comment-vendre">Comment vendre</a></li>
+                        <li><a href="/about.html#comment-acheter">Comment acheter</a></li>
+                        <li><a href="/chatvroomm.html">ChatVroomm</a></li>
+                        <li><a href="/payment.html">Paiements</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>A propos</h4>
+                    <ul>
+                        <li><a href="/about.html#histoire">Notre histoire</a></li>
+                        <li><a href="/about.html#conditions">Conditions d'utilisation</a></li>
+                        <li><a href="/about.html#confidentialite">Confidentialite</a></li>
+                        <li><a href="/about.html#faq">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Kvroomm 3D Art Studio. Tous droits reserves.</span>
+                <span>Concu pour les createurs 3D, partout dans le monde.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/home.js"></script>
+</body>
+</html>

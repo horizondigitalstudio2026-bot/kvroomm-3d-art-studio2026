@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "kvroomm-3d-art-studio",
+  "version": "1.0.0",
+  "description": "Kvroomm 3D Art Studio - Plateforme de partage et vente d'oeuvres 3D (style Pinterest)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node database/seed.js",
+    "seed:samples": "node database/seed-samples.js"
+  },
+  "keywords": ["3d", "art", "marketplace", "pinterest-clone"],
+  "author": "Kvroomm",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "better-sqlite3": "^11.3.0",
+    "connect-sqlite3": "^0.9.15",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.5",
+    "nodemailer": "^6.9.14",
+    "uuid": "^10.0.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0",
+    "cookie-parser": "^1.4.6",
+    "sharp": "^0.33.5",
+    "express-rate-limit": "^7.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

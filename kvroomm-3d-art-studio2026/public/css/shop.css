@@ -1,0 +1,79 @@
+.shop-hero { padding: var(--space-10) 0 var(--space-6); text-align: center; border-bottom: 1px solid var(--border-subtle); }
+.shop-hero h1 { font-size: var(--fs-2xl); margin-bottom: var(--space-3); }
+.shop-hero p { color: var(--text-secondary); max-width: 520px; margin: 0 auto var(--space-6); }
+.shop-search { display: flex; max-width: 520px; margin: 0 auto; gap: var(--space-2); }
+.shop-search input {
+    flex: 1;
+    padding: 12px 18px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: var(--fs-sm);
+}
+.shop-search input:focus { outline: none; border-color: var(--electric-blue-2); }
+
+.shop-body { padding: var(--space-8) 0 var(--space-12); }
+.shop-layout { display: grid; grid-template-columns: 220px 1fr; gap: var(--space-8); align-items: start; }
+
+.shop-filters { position: sticky; top: 100px; display: flex; flex-direction: column; gap: var(--space-6); }
+.filter-block h3 { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: var(--space-3); }
+.filter-link { display: block; padding: 6px 0; font-size: var(--fs-sm); color: var(--text-secondary); }
+.filter-link:hover, .filter-link.active { color: var(--electric-blue-2); }
+.publish-block { display: flex; flex-direction: column; gap: var(--space-2); }
+.full-width { width: 100%; }
+
+/* --- Grille Masonry (colonnes CSS, pas de librairie externe) --- */
+.masonry-grid {
+    column-count: 4;
+    column-gap: var(--space-4);
+}
+.pin-card {
+    break-inside: avoid;
+    margin-bottom: var(--space-4);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: transform var(--dur-med) var(--ease-signature), border-color var(--dur-med);
+}
+.pin-card:hover { transform: translateY(-4px); border-color: var(--border-strong); }
+.pin-media { position: relative; display: block; }
+.pin-media img { width: 100%; display: block; }
+.pin-info { padding: var(--space-4); }
+.pin-title { font-size: var(--fs-base); margin-bottom: var(--space-2); }
+.pin-meta { display: flex; justify-content: space-between; font-size: var(--fs-xs); color: var(--text-muted); margin-bottom: var(--space-3); }
+.pin-stats { display: flex; gap: var(--space-4); font-size: var(--fs-xs); color: var(--text-secondary); margin-bottom: var(--space-3); }
+.pin-actions { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+
+/* --- Page detail oeuvre --- */
+.artwork-layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space-8); }
+.artwork-media { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); }
+.artwork-info h1 { font-size: var(--fs-2xl); margin: var(--space-3) 0; }
+.artwork-desc { color: var(--text-secondary); margin-bottom: var(--space-5); }
+.artwork-author { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
+.artwork-author img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.artwork-author-name { display: block; font-weight: 600; }
+.artwork-category { font-size: var(--fs-xs); color: var(--text-muted); }
+.artwork-stats { display: flex; gap: var(--space-5); color: var(--text-secondary); font-size: var(--fs-sm); margin-bottom: var(--space-6); }
+.artwork-actions { display: flex; gap: var(--space-3); }
+
+.comments-section { margin-top: var(--space-10); }
+.comments-section h2 { margin-bottom: var(--space-5); font-size: var(--fs-lg); }
+.comment-item { display: flex; gap: var(--space-3); padding: var(--space-4) 0; border-bottom: 1px solid var(--border-subtle); }
+.comment-item img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.comment-author { font-weight: 600; font-size: var(--fs-sm); }
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .shop-layout { grid-template-columns: 1fr; }
+    .shop-filters { position: static; flex-direction: row; flex-wrap: wrap; gap: var(--space-6); }
+    .masonry-grid { column-count: 3; }
+    .artwork-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+    .masonry-grid { column-count: 2; }
+}
+@media (max-width: 480px) {
+    .masonry-grid { column-count: 1; }
+}
